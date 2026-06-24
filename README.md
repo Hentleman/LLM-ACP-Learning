@@ -1,2 +1,7 @@
 # LLM ACP Learning
-Notes from studying the Alibaba Cloud Large Model ACP Senior Engineer Certification course.
+学习阿里云大模型高级工程师ACP认证课程的笔记。
+
+## 更新日志
+- 2026.6.24
+    - 创建仓库，完成环境配置
+    - **发现还需要先加深Python基础，暂且搁置此项目**
