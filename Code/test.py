@@ -1,5 +1,9 @@
-from lib.load_config import load_key
+from lib.load_config import load_key, print_apikey
 
 
-
-load_key()
+def __main__():
+    load_key()
+    print_apikey()
+    
+    
+__main__()

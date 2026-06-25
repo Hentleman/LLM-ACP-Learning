@@ -12,11 +12,12 @@ sys.path.insert(0, os.getcwd())
 def load_key():
     config_file = 'config/config.conf'
     if os.path.exists(config_file):
-        with open("./config/config.conf") as f:
+        with open(config_file) as f:
             if f:
-                config = json.load(f.read())
+                config = json.load(f)
                 if config:
                     os.environ["API_KEY"] = config["API_KEY"]
+                    
                     return
             
     root = tk.Tk()
@@ -37,6 +38,7 @@ def load_key():
 
     root.destroy()
 
-        
+def print_apikey():
+    print(os.environ['API_KEY'])
             
         
