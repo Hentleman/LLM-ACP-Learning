@@ -1,2 +1,4 @@
-Code\lib\__pycache__\
-Code\config\
+code/config/
+models/
+code/knowledge_base
+code/test.py
