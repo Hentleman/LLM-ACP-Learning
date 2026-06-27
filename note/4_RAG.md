@@ -241,7 +241,7 @@ index = load_index_from_storage(storage_context,embed_model=DashScopeEmbedding(
 print("成功从knowledge_base/test路径加载索引")
 ```
 
-> 可以将这些代码进行封装。[utils/rag.py](../code/mylib/rag.py)
+> 可以将这些代码进行封装。[rag.py](../code/mylib/rag.py)
 
 ### 3.3 RAG多轮对话
 当用户进行连续对话时，问题可能依赖于上下文，如：

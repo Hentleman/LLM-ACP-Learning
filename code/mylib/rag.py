@@ -37,6 +37,7 @@ def indexing(doc_path='./docs', save_path="knowledge_base/test"):
     index = create_index(doc_path)
     index.storage_context.persist(save_path)
     print(f"索引文件保存到了 {save_path}")
+    return index
 
 def load_index(load_path="knowledge_base/test"):
     # 将本地索引文件加载为索引
@@ -48,13 +49,7 @@ def load_index(load_path="knowledge_base/test"):
     print(f"成功从 {load_path} 路径加载索引")
     return index
 
-def create_engine(load_path='knowledge_base/test'):
-    print("正在创建提问引擎...")
-    if os.path.exists(load_path):
-        index = load_index(load_path)
-    else:
-        index = indexing()
-    
+def create_engine(index):
     query_engine = index.as_query_engine(
         streaming=True,
         llm=OpenAILike(
@@ -65,11 +60,34 @@ def create_engine(load_path='knowledge_base/test'):
             ))
     return query_engine
 
-def ask(question, load_path='knowledge_base/test'):
-    print("正在生成回复...")
-    query_engine = create_engine()
-    streaming_response = query_engine.query('我们公司项目管理应该用什么工具')
-    
-    # 采用流式输出
-    print("回答是：")
+def ask(question, query_engine):
+    streaming_response = query_engine.query(question)
     streaming_response.print_response_stream()
+    
+from llama_index.core import PromptTemplate
+def update_prompt_template(
+        query_engine,
+        qa_prompt_tmpl_str = (
+        "你叫公司小蜜，是公司的答疑机器人。你需要仔细阅读参考信息，然后回答大家提出的问题。"
+        "注意事项：\n"
+        "1. 根据上下文信息而非先验知识来回答问题。\n"
+        "2. 如果是工具咨询类问题，请务必给出下载地址链接。\n"
+        "3. 如果员工部门查询问题，请务必注意有同名员工的情况，可能有2个、3个甚至更多同名的人\n"
+        "以下是参考信息。"
+        "---------------------\n"
+        "{context_str}\n"
+        "---------------------\n"
+        "问题：{query_str}\n。"
+        "回答："
+    )):
+    """
+    修改prompt模板
+    输入是prompt修改前的query_engine，以及提示词模板；输出是prompt修改后的query_engine
+    """
+    qa_prompt_tmpl_str = qa_prompt_tmpl_str
+    qa_prompt_tmpl = PromptTemplate(qa_prompt_tmpl_str)
+    query_engine.update_prompts(
+        {"response_synthesizer:text_qa_template": qa_prompt_tmpl}
+    )
+    # print("提示词模板修改成功")
+    return query_engine
