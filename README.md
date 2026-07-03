@@ -47,3 +47,5 @@
     - 扩展：GraphRAG。
 - 11_记忆功能
     - 实现11_3_rolling_summary.py
+- 12_Skill
+    - 了解github的自动化测试。
