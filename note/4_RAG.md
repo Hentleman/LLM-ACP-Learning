@@ -234,11 +234,11 @@ print("索引文件保存到了knowledge_base/test")
 ```python
 # 将本地索引文件加载为索引
 from llama_index.core import StorageContext,load_index_from_storage
-storage_context = StorageContext.from_defaults(persist_dir="knowledge_base/test")
-index = load_index_from_storage(storage_context,embed_model=DashScopeEmbedding(
-        model_name=DashScopeTextEmbeddingModels.TEXT_EMBEDDING_V2
+storage_context = StorageContext.from_defaults(persist_dir=load_path)
+index = load_index_from_storage(storage_context,embed_model=HuggingFaceEmbedding(
+        model_name=local_model_name  # 改成实际路径
     ))
-print("成功从knowledge_base/test路径加载索引")
+print(f"成功从 {load_path} 路径加载索引")
 ```
 
 > 可以将这些代码进行封装。[rag.py](../code/mylib/rag.py)

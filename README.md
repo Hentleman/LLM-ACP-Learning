@@ -49,3 +49,5 @@
     - 实现11_3_rolling_summary.py
 - 12_Skill
     - 了解github的自动化测试。
+- 13_用评测驱动Agent开发
+    - 了解Tracing

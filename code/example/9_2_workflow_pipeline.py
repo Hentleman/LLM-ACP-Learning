@@ -23,9 +23,9 @@ def create_agent(
     model_name: str = "deepseek-v4-flash",
     multi_agent: bool = True,
 ) -> ReActAgent:
-    """Create a ReActAgent with a DashScope chat model.
+    """Create a ReActAgent with a OpenAI chat model.
 
-    The API key is read from ``DASHSCOPE_API_KEY``; a placeholder is used if absent
+    The API key is read from ``API_KEY``; a placeholder is used if absent
     so that the script remains runnable in dry-run/demo environments.
     """
 

@@ -16,7 +16,7 @@ import os
 from textwrap import dedent
 
 from agentscope.agent import ReActAgent
-from agentscope.formatter import DashScopeChatFormatter
+from agentscope.formatter import DeepSeekChatFormatter
 from agentscope.memory import InMemoryMemory
 from agentscope.message import Msg
 from agentscope.model import OpenAIChatModel
@@ -52,7 +52,7 @@ def create_writer_agent() -> ReActAgent:
             client_kwargs={"base_url" : "https://api.deepseek.com"},
             stream=False,
         ),
-        formatter=DashScopeChatFormatter(),
+        formatter=DeepSeekChatFormatter(),
         toolkit=toolkit,
         memory=InMemoryMemory(),
         max_iters=10,  # 最多迭代 10轮（示例配置，实际应根据任务复杂度和成本预算调整）
