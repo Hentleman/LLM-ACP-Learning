@@ -1,0 +1,39 @@
+{"query": "我的阿里云盘上有一个共享文件夹别人打不开，权限设置有问题，另外我想查询上季度部门培训的签到记录。", "ground_truth": {"intents": ["IT支持", "考勤请假"], "department": "IT", "urgency": "中", "entities": {"共享文件夹": "阿里云盘", "上季度": "部门培训签到记录"}, "route": "multi_intent_split"}}
+{"query": "新员工入职培训的签到二维码在哪里获取？我是下周一入职的。", "ground_truth": {"intents": ["入职办理"], "department": "HR", "urgency": "中", "entities": {"入职日期": "下周一"}, "route": "rag_query"}}
+{"query": "电脑突然卡死，连强制重启都不行，救命！", "ground_truth": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "报销单里的餐饮发票限额是500元，但我吃了550元，差这50元系统就死活不通过？这规定是谁定的？另外，能帮我查一下我上个月从阿里云下载的数据备份放在哪儿了吗？", "ground_truth": {"intents": ["报销催办", "制度咨询", "IT支持"], "department": "财务", "urgency": "中", "entities": {"发票限额": 500, "实际金额": 550, "时间": "上个月", "云服务商": "阿里云", "数据类型": "数据备份"}, "route": "multi_intent_split"}}
+{"query": "我已经签了offer，但是入职日期想推迟一周，怎么申请？", "ground_truth": {"intents": ["入职办理", "制度咨询"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "连接钉钉Wi-Fi需要输入什么密码？", "ground_truth": {"intents": ["IT支持"], "department": "IT", "urgency": "低", "entities": {}, "route": "direct_answer"}}
+{"query": "我想申请服务器权限，需要在阿里云上操作还是走内部审批流？", "ground_truth": {"intents": ["权限申请"], "department": "IT", "urgency": "低", "entities": {"system": "阿里云", "permission_type": "服务器权限"}, "route": "rag_query"}}
+{"query": "我的年假余额还能休几天？", "ground_truth": {"intents": ["年假查询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "市场部的办公区域在哪个楼层？", "ground_truth": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {"部门": "市场部"}, "route": "rag_query"}}
+{"query": "我的钉钉“工作台”里突然所有应用图标都变成灰色，点击无反应，但其他同事正常，怀疑账号被异常锁定，请人工检查账号状态并解除限制，这已经影响我半天工作了。", "ground_truth": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"系统名称": "钉钉"}, "route": "escalate"}}
+{"query": "我的钉钉邮箱收不到来自通义千问的会议邀请，是不是被拦截了？还有，我昨天申请的杭州办公室访客权限为什么只批了一天？我明明填了三天！", "ground_truth": {"intents": ["IT支持", "权限申请"], "department": "行政", "urgency": "中", "entities": {"邮箱系统": "钉钉邮箱", "应用名称": "通义千问", "事件": "会议邀请", "地点": "杭州办公室", "申请天数": "三天", "批准天数": "一天", "时间": "昨天"}, "route": "multi_intent_split"}}
+{"query": "请问出差补贴中的“误餐补贴”和“伙食补贴”有什么区别？额度分别是多少？", "ground_truth": {"intents": ["差旅申请", "制度咨询"], "department": "财务", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "申请审批的时候，钉钉流程里需要上传什么附件？有模板吗？", "ground_truth": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {"系统": "钉钉"}, "route": "rag_query"}}
+{"query": "今天下午的上班打卡截止时间是几点？", "ground_truth": {"intents": ["考勤请假"], "department": "HR", "urgency": "中", "entities": {"日期": "今天"}, "route": "direct_answer"}}
+{"query": "报销系统在我提交6月杭州差旅费时，自动关联了错误的预算项目（从我个人培训预算扣款），实际应走部门团建费用，人工申诉后机器人反复回复“请重新提交”，请直接人工修正。", "ground_truth": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"日期": "6月", "地点": "杭州", "错误预算项目": "个人培训预算", "正确预算项目": "部门团建费用"}, "route": "escalate"}}
+{"query": "钉钉日程里的会议邀请我无法接受，显示“日期已过期”，但会议明明在下周。", "ground_truth": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"system": "钉钉", "error": "日期已过期", "meeting_time": "下周"}, "route": "escalate"}}
+{"query": "我想提前知道座位号，4月28日入职，能提前分配吗？", "ground_truth": {"intents": ["入职办理"], "department": "行政", "urgency": "低", "entities": {"日期": "4月28日"}, "route": "rag_query"}}
+{"query": "急！明天出差，今晚系统里订酒店点不动，快看看！", "ground_truth": {"intents": ["差旅申请", "IT支持"], "department": "IT", "urgency": "高", "entities": {"出差日期": "明天"}, "route": "escalate"}}
+{"query": "请问公司出差住宿标准：在一线城市如上海，单间上限是500元/晚吗？如果超标了需要特批吗？", "ground_truth": {"intents": ["差旅申请", "制度咨询"], "department": "财务", "urgency": "中", "entities": {"地点": "上海", "金额上限": "500元/晚", "住宿类型": "单间"}, "route": "rag_query"}}
+{"query": "我们部门的工位安排表在哪里可以查看？", "ground_truth": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "员工手册里说年假要提前一周申请，但临时有事能不能特批？", "ground_truth": {"intents": ["制度咨询", "考勤请假"], "department": "HR", "urgency": "中", "entities": {}, "route": "escalate"}}
+{"query": "请问我的邮箱密码重置后无法登录新密码，但旧密码还能用，这是什么情况？", "ground_truth": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {}, "route": "escalate"}}
+{"query": "我公司规定出差前必须通过钉钉申请，但有一次紧急出差来不及申请，事后补办可以吗？需要什么证明材料？", "ground_truth": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "公司关于迟到有哪些规定？", "ground_truth": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "工牌怎么办理？入职当天就能拿到吗？", "ground_truth": {"intents": ["入职办理"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "那个季度绩效考核表在哪下载？", "ground_truth": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "入职当天能领电脑和工位吗？需要找谁领？", "ground_truth": {"intents": ["入职办理", "IT支持"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "请问年假是按入职周年算还是自然年？我去年7月入职，今年能休多少天？", "ground_truth": {"intents": ["年假查询"], "department": "HR", "urgency": "中", "entities": {"入职时间": "去年7月"}, "route": "rag_query"}}
+{"query": "今年我休了5天年假，但系统显示剩余0，是不是算错了？我工龄满10年应该有15天吧？", "ground_truth": {"intents": ["年假查询", "制度咨询"], "department": "HR", "urgency": "中", "entities": {"工龄": "10年", "已休天数": 5, "系统剩余": 0}, "route": "rag_query"}}
+{"query": "我7月15日从成都出差到重庆，当时在钉钉上申请了预支差旅费2000元，但实际花费只有1500元，剩下的500元需要退回吗？怎么操作？", "ground_truth": {"intents": ["差旅申请", "报销催办", "制度咨询"], "department": "财务", "urgency": "中", "entities": {"出发日期": "7月15日", "出发地": "成都", "目的地": "重庆", "预支金额": 2000, "实际花费": 1500, "剩余金额": 500}, "route": "rag_query"}}
+{"query": "代码仓库拉取代码时报403，需要紧急授予星辰项目的主干权限。", "ground_truth": {"intents": ["权限申请"], "department": "IT", "urgency": "高", "entities": {"项目": "星辰项目", "权限类型": "主干权限"}, "route": "escalate"}}
+{"query": "我申请了远程办公，但审批通过后我的钉钉打卡还是提示“不在公司范围”，需要手动修正吗？", "ground_truth": {"intents": ["IT支持", "制度咨询"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "我申请了杭州办公室的会议室，但钉钉上显示冲突，实际上那个时间段根本没人用，是不是系统抽风？还有，我笔记本电脑的电池鼓包了，能申请换新吗？谢谢！", "ground_truth": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"地点": "杭州办公室", "设备": "笔记本电脑电池", "问题描述": "会议室冲突、电池鼓包"}, "route": "multi_intent_split"}}
+{"query": "邮件发错了，收件人里有个外部邮箱，能撤回不？", "ground_truth": {"intents": ["IT支持", "制度咨询"], "department": "IT", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "我下周入职，但HR让我提前在钉钉上填个人信息，具体怎么操作？", "ground_truth": {"intents": ["入职办理"], "department": "HR", "urgency": "中", "entities": {"日期": "下周", "系统": "钉钉"}, "route": "rag_query"}}
+{"query": "我的报销单包含一笔200元的打车费，但政策规定市内交通费每天上限150元，这算超标吗？怎么办？", "ground_truth": {"intents": ["报销催办", "制度咨询"], "department": "财务", "urgency": "低", "entities": {"打车费": 200, "每日上限": 150}, "route": "rag_query"}}
+{"query": "老板让我下周五去广州出差，但我的身份证过期了，用电子证件能订票吗，同时我想申请一个高德地图的企业用车账户。", "ground_truth": {"intents": ["差旅申请", "权限申请", "制度咨询"], "department": "行政", "urgency": "中", "entities": {"日期": "下周五", "地点": "广州", "证件问题": "身份证过期", "系统": "高德地图"}, "route": "multi_intent_split"}}
+{"query": "请问通义千问智能助手在几楼办公？", "ground_truth": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {}, "route": "escalate"}}
+{"query": "我刚入职，请问怎么在钉钉上提交我的银行卡信息用于工资发放？", "ground_truth": {"intents": ["入职办理", "IT支持"], "department": "HR", "urgency": "中", "entities": {"系统名称": "钉钉"}, "route": "rag_query"}}

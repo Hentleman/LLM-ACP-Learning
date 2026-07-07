@@ -147,7 +147,7 @@ def load_nltk():
 
 编写脚本下载 embedding 模型，**运行一次即可**
 ```python
-#tool\download_model.py
+#tool\download_embedding_model.py
 from modelscope import snapshot_download
 
 # 模型在 ModelScope 上的 ID

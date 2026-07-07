@@ -1,4 +1,4 @@
-#tool\download_model.py
+#tool\download_embedding_model.py
 
 from modelscope import snapshot_download
 

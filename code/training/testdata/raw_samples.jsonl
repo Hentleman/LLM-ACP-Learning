@@ -1,0 +1,261 @@
+{"query": "预算审批流程中，超过5万元的采购需要谁签字？", "label": {"intents": ["制度咨询"], "department": "财务", "urgency": "低", "entities": {"金额": "5万元"}, "route": "rag_query"}}
+{"query": "申请开通某个内部系统的访问权限，流程是怎样的？需要部门主管先审批吗？", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "人力资源部的办公室具体地址是？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {"部门": "人力资源部"}, "route": "direct_answer"}}
+{"query": "请问出差补贴中的“误餐补贴”和“伙食补贴”有什么区别？额度分别是多少？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "财务", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "阿里云盘空间不够了，申请扩容找谁？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "我已经签了offer，但是入职日期想推迟一周，怎么申请？", "label": {"intents": ["入职办理", "制度咨询"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "同事刚离职，他共享的钉钉群文件我看不到了，咋恢复？", "label": {"intents": ["IT支持", "权限申请"], "department": "IT", "urgency": "中", "entities": {}, "route": "escalate"}}
+{"query": "请问年度差旅预算有上限吗？我今年已经出差了8次，总花费约3万元，是否还可以继续申请？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "行政", "urgency": "中", "entities": {"次数": "8", "金额": "30000元"}, "route": "rag_query"}}
+{"query": "报销附件上传失败，提示“文件格式不支持”，但我用的是PDF，这是怎么回事？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"文件格式": "PDF"}, "route": "escalate"}}
+{"query": "新员工入职培训的签到二维码在哪里获取？我是下周一入职的。", "label": {"intents": ["入职办理"], "department": "HR", "urgency": "中", "entities": {"入职日期": "下周一"}, "route": "rag_query"}}
+{"query": "紧急！我明天就要出发去广州参加阿里云峰会，但差旅申请还没批下来，能不能加急处理？审批人是谁？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "行政", "urgency": "高", "entities": {"日期": "明天", "地点": "广州", "事件": "阿里云峰会"}, "route": "multi_intent_split"}}
+{"query": "刚才钉钉视频会议时，我的麦克风突然无法收音，但系统显示设备正常，重启后依然如此，影响与客户的季度复盘会议，请IT紧急远程诊断或安排备用设备。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "我负责的阿里云存储项目因紧急需求，需要在本周五前开通香港节点的读写权限，但权限审批流程要求逐级签字，副总裁出差无法钉钉审批，请人工特批并授权临时通道。", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "高", "entities": {"项目名称": "阿里云存储项目", "节点": "香港", "权限类型": "读写权限", "截止日期": "本周五", "审批人状态": "副总裁出差"}, "route": "escalate"}}
+{"query": "申请开通“夸克知识引擎”的企业版搜索权限，用于内部培训。", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "中", "entities": {"系统名称": "夸克知识引擎", "用途": "内部培训"}, "route": "rag_query"}}
+{"query": "夸克网盘的上传速度慢，是网络问题吗？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "低", "entities": {}, "route": "direct_answer"}}
+{"query": "我的报销单包含一笔200元的打车费，但政策规定市内交通费每天上限150元，这算超标吗？怎么办？", "label": {"intents": ["报销催办", "制度咨询"], "department": "财务", "urgency": "低", "entities": {"打车费": 200, "每日上限": 150}, "route": "rag_query"}}
+{"query": "申请VPN权限需要什么条件？我在家办公需要连公司内网。", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "中", "entities": {"权限": "VPN", "场景": "在家办公", "目的": "连接公司内网"}, "route": "rag_query"}}
+{"query": "管理后台的“用户管理”模块进不去，显示“无权限”，需要开通。", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "中", "entities": {"系统": "管理后台用户管理模块"}, "route": "rag_query"}}
+{"query": "我上周的报销单还没到账，能帮我催一下吗？另外这个月报销截止日期是几号？", "label": {"intents": ["报销催办", "制度咨询"], "department": "财务", "urgency": "中", "entities": {}, "route": "multi_intent_split"}}
+{"query": "新员工入职需要带哪些材料？身份证复印件要几份？", "label": {"intents": ["入职办理"], "department": "HR", "urgency": "低", "entities": {"材料": "身份证复印件"}, "route": "direct_answer"}}
+{"query": "我不太确定是否需要提供体检报告，能帮我确认一下吗？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我申请了杭州办公室的会议室，但钉钉上显示冲突，实际上那个时间段根本没人用，是不是系统抽风？还有，我笔记本电脑的电池鼓包了，能申请换新吗？谢谢！", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"地点": "杭州办公室", "设备": "笔记本电脑电池", "问题描述": "会议室冲突、电池鼓包"}, "route": "multi_intent_split"}}
+{"query": "我是入职3个月的试用期员工，钉钉上的考勤统计显示我有5次“未打卡”，但每天我都正常上下班并拍到了公司门禁记录，人事系统自动扣了绩效，这明显是打卡设备故障，请人工调取监控核实。", "label": {"intents": ["考勤请假", "IT支持"], "department": "HR", "urgency": "高", "entities": {"未打卡次数": 5, "员工状态": "试用期"}, "route": "escalate"}}
+{"query": "我今年的年假还剩多少天？", "label": {"intents": ["年假查询"], "department": "HR", "urgency": "中", "entities": {}, "route": "direct_answer"}}
+{"query": "报销单提交后多久能到账？我的已经两周了还没动静。", "label": {"intents": ["报销催办", "制度咨询"], "department": "财务", "urgency": "高", "entities": {"时长": "两周"}, "route": "escalate"}}
+{"query": "我的显示器坏了，已经报修三天，什么时候能来修？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"设备": "显示器", "天数": "三天"}, "route": "rag_query"}}
+{"query": "我的钉钉突然闪退打不开，明天要飞去杭州办公室出差，这破系统是不是又崩了？另外，能帮我查一下杭州办公室的WiFi密码吗？谢谢！", "label": {"intents": ["IT支持", "制度咨询"], "department": "IT", "urgency": "高", "entities": {"date": "明天", "location": "杭州办公室", "system": "钉钉"}, "route": "multi_intent_split"}}
+{"query": "我的报销单被驳回了，理由是“酒店发票抬头错误”，我重新开票后如何再次提交？需要重新走审批吗？", "label": {"intents": ["报销催办", "制度咨询"], "department": "财务", "urgency": "中", "entities": {"驳回原因": "酒店发票抬头错误"}, "route": "rag_query"}}
+{"query": "去杭州出差的差旅标准是多少？", "label": {"intents": ["差旅申请"], "department": "行政", "urgency": "中", "entities": {"地点": "杭州"}, "route": "rag_query"}}
+{"query": "今天下午的上班打卡截止时间是几点？", "label": {"intents": ["考勤请假"], "department": "HR", "urgency": "中", "entities": {"日期": "今天"}, "route": "direct_answer"}}
+{"query": "我是新员工李浩，入职时人事在钉钉上帮我开通了食堂门禁，但刷脸一直提示“未注册”，门卫让我走人工通道，然而HR系统显示我已绑定，请人工同步数据并修复。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"name": "李浩", "systems": ["钉钉", "HR系统", "门禁系统"]}, "route": "escalate"}}
+{"query": "公积金基数哪里查？钉钉人事页面能看吗？", "label": {"intents": ["制度咨询", "IT支持"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "3月20日请了半天病假，但钉钉请假单忘了关联医院证明，现在补传还来得及吗，另外我上个月的项目奖金发放明细在哪里查？", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "中", "entities": {"请假日期": "3月20日", "请假类型": "病假", "系统": "钉钉", "证明类型": "医院证明", "查询内容": "项目奖金发放明细", "时间": "上个月"}, "route": "multi_intent_split"}}
+{"query": "VPN突然断开了，会议马上要开始，能快速帮我恢复吗？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"系统": "VPN"}, "route": "escalate"}}
+{"query": "2楼茶水间旁边那台扫描仪能正常用吗？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"位置": "2楼茶水间旁边", "设备": "扫描仪"}, "route": "direct_answer"}}
+{"query": "内网访问公司内部的“磐石文件服务器”总是需要重复验证。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"system": "磐石文件服务器"}, "route": "rag_query"}}
+{"query": "代码仓库的合并请求无法提交，提示没有写入权限，请加一下权限。", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "中", "entities": {}, "route": "escalate"}}
+{"query": "星辰系统打开慢得像幻灯片，点击菜单要等半分钟，影响工作。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"system": "星辰系统"}, "route": "escalate"}}
+{"query": "新来的同事需要申请哪些系统权限？比如阿里云和钉钉。", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "低", "entities": {"系统名称": ["阿里云", "钉钉"]}, "route": "rag_query"}}
+{"query": "昨天在夸克上提交了出差申请，但到现在还没看到审批人，流程卡在部门经理那里，请问审批时限是多久？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "行政", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "去年年底的绩效奖金，系统显示我被评为B级，但部门主管王明在钉钉私聊中承诺我至少是A-，而且我的业绩数据在阿里云后台有据可查，请人工重新评估并解释评分依据。", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "高", "entities": {"时间": "去年年底", "评级": "B级、A-", "人名": ["王明"], "系统": ["钉钉", "阿里云后台"]}, "route": "escalate"}}
+{"query": "想申请个阿里云测试服务器，怎么操作？", "label": {"intents": ["IT支持", "权限申请"], "department": "IT", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我上个月出差去杭州的差旅报销迟迟没到账，财务说已经审批通过了，能查一下卡在哪里吗？", "label": {"intents": ["报销催办"], "department": "财务", "urgency": "中", "entities": {"报销类型": "差旅报销", "时间": "上月", "地点": "杭州", "状态": "审批通过"}, "route": "escalate"}}
+{"query": "账号连续输错三次被锁定，现在无法登录内网考勤系统。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"系统名称": "内网考勤系统"}, "route": "escalate"}}
+{"query": "我在钉钉上发起差旅申请时，系统提示“预算不足”，但我看了部门预算还有余额，这是怎么回事？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"系统": "钉钉"}, "route": "escalate"}}
+{"query": "市场部的办公区域在哪个楼层？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {"部门": "市场部"}, "route": "rag_query"}}
+{"query": "培训资料要提前下载吗？夸克网盘有链接吗？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我的阿里云账户被冻结了，提示“欠费”，但我刚充值过，能帮我查一下吗？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"系统": "阿里云", "状态": "欠费", "动作": "充值"}, "route": "escalate"}}
+{"query": "怎么找到新入职员工的工位编号？", "label": {"intents": ["入职办理"], "department": "行政", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "访问内部知识库时页面空白，内网访问设置是不是有问题？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "去杭州办公室出差，飞猪上订的酒店发票抬头填错了，能重开吗？还有，我公司的差旅报销系统里为什么没有“高铁改签费”这个选项？让我手动填？", "label": {"intents": ["差旅申请", "IT支持"], "department": "财务", "urgency": "中", "entities": {"地点": "杭州办公室", "平台": "飞猪", "凭证类型": "酒店发票", "报销项": "高铁改签费"}, "route": "multi_intent_split"}}
+{"query": "我的钉钉“工作台”里突然所有应用图标都变成灰色，点击无反应，但其他同事正常，怀疑账号被异常锁定，请人工检查账号状态并解除限制，这已经影响我半天工作了。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"系统名称": "钉钉"}, "route": "escalate"}}
+{"query": "我有一笔2024年11月10日到11月13日去武汉出差的报销，到现在还没收到款，能帮我查一下进度吗？钉钉审批单号是D-20241115-003。", "label": {"intents": ["报销催办"], "department": "财务", "urgency": "中", "entities": {"start_date": "2024-11-10", "end_date": "2024-11-13", "location": "武汉", "approval_number": "D-20241115-003"}, "route": "rag_query"}}
+{"query": "上周四我提交的阿里云服务器续费申请，审批链包括主管、财务总监、CTO，目前只通过了前两级，但服务器今天到期，订单即将自动关停，请人工加急处理最后一级审批。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"申请事项": "阿里云服务器续费", "已通过审批层": ["主管", "财务总监"], "待审批层": ["CTO"], "到期时间": "今天"}, "route": "escalate"}}
+{"query": "紧急求助！我在通义千问上提交的差旅申请被退回，提示“目的地城市与出差任务不符”，但我确实要去上海见客户，需要怎么修改？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "行政", "urgency": "高", "entities": {"目的地": "上海", "任务": "见客户"}, "route": "rag_query"}}
+{"query": "钉钉上的下午打卡时间从几点开始？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "需要临时查看销售数据中心的上月报表，申请数据查看权限。", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "中", "entities": {"datacenter": "销售数据中心", "report": "上月报表"}, "route": "escalate"}}
+{"query": "公司有没有弹性工作制？早上最晚几点到？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "夸克网盘的文件分享链接失效了，但分享时间还没到，是权限设置的问题吗？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"系统名称": "夸克网盘"}, "route": "rag_query"}}
+{"query": "我的座位在哪？钉钉上那个座位图点不开。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {}, "route": "escalate"}}
+{"query": "报销单里的餐饮发票限额是500元，但我吃了550元，差这50元系统就死活不通过？这规定是谁定的？另外，能帮我查一下我上个月从阿里云下载的数据备份放在哪儿了吗？", "label": {"intents": ["报销催办", "制度咨询", "IT支持"], "department": "财务", "urgency": "中", "entities": {"发票限额": 500, "实际金额": 550, "时间": "上个月", "云服务商": "阿里云", "数据类型": "数据备份"}, "route": "multi_intent_split"}}
+{"query": "邮件发错了，收件人里有个外部邮箱，能撤回不？", "label": {"intents": ["IT支持", "制度咨询"], "department": "IT", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "新同事4月28日入职，但人事系统里他的工号一直生成不出来，导致钉钉账号无法创建，你们能不能先把基础权限手动开了？别让他干等！", "label": {"intents": ["入职办理", "IT支持", "权限申请"], "department": "IT", "urgency": "高", "entities": {"date": "4月28日", "system": ["人事系统", "钉钉"], "permission": "基础权限"}, "route": "escalate"}}
+{"query": "钉钉上的加班申请流程被驳回了，理由是加班原因不明确，我该怎么修改，同时我想查一下今年累计的调休小时数有多少。", "label": {"intents": ["制度咨询", "考勤请假"], "department": "HR", "urgency": "中", "entities": {"年份": "今年"}, "route": "multi_intent_split"}}
+{"query": "下周三的团队周会改成线上还是线下？需要提前预定会议室吗？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "中", "entities": {"时间": "下周三"}, "route": "escalate"}}
+{"query": "制度上说加班满3小时可调休，但我加了4小时只给我算2小时，这账怎么算的？还有，我的钉钉考勤数据导出总是乱码，能远程帮我修一下吗？谢谢！", "label": {"intents": ["制度咨询", "IT支持"], "department": "HR", "urgency": "中", "entities": {"加班时长": "4小时", "计算时长": "2小时", "系统": "钉钉"}, "route": "multi_intent_split"}}
+{"query": "入职培训安排在4月28日，但制度上写的新员工第一天要签保密协议，到底听谁的？还有，我工位的网线接口坏了，IT能不能今天就派人来修？拜托了！", "label": {"intents": ["制度咨询", "入职办理", "IT支持"], "department": "IT", "urgency": "高", "entities": {"入职培训日期": "4月28日", "IT问题": "网线接口损坏"}, "route": "multi_intent_split"}}
+{"query": "我想把桌面电脑的内存升级到16G，需要走什么流程？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "低", "entities": {"硬件升级": "内存升级到16G"}, "route": "rag_query"}}
+{"query": "我通过通义千问提交的IT工单编号TQ-0921，描述的是钉钉文档无法同步到阿里云盘的问题，连续两次被机器人自动回复“请尝试重启客户端”，但根本无效，请升级到人工技术支持。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"工单编号": "TQ-0921", "问题描述": "钉钉文档无法同步到阿里云盘"}, "route": "escalate"}}
+{"query": "请问年假计算的时候，病假和事假会不会影响年假天数？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {"病假": "病假", "事假": "事假"}, "route": "rag_query"}}
+{"query": "权限升级申请提交了一周没反应，是不是我级别不够就不配用新的通义千问功能？另外，我前天用夸克扫描的合同文件找不到了，能帮忙恢复吗？", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "高", "entities": {"时间": "前天", "系统": "通义千问", "文件类型": "合同文件", "应用": "夸克扫描"}, "route": "multi_intent_split"}}
+{"query": "我去年还有3天年假没用完，能转到今年用吗？怎么计算有效期？", "label": {"intents": ["年假查询", "制度咨询"], "department": "HR", "urgency": "中", "entities": {"天数": "3"}, "route": "rag_query"}}
+{"query": "工牌怎么办理？入职当天就能拿到吗？", "label": {"intents": ["入职办理"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "钉钉文档里有人匿名修改了我的项目方案，能查到是谁吗？", "label": {"intents": ["IT支持", "权限申请"], "department": "IT", "urgency": "高", "entities": {"系统": "钉钉文档"}, "route": "escalate"}}
+{"query": "钉钉视频会议突然没声音了，麦克风也检测不到。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"system": "钉钉", "feature": "视频会议", "device": "麦克风"}, "route": "rag_query"}}
+{"query": "上个月我加班了28小时，系统只计算了16小时，剩下的12小时被标记为“无效加班”，我保留了钉钉打卡记录和团队经理签字确认的加班申请表，请人工核对并补录工时。", "label": {"intents": ["考勤请假"], "department": "HR", "urgency": "中", "entities": {"总加班时长": "28小时", "已计算时长": "16小时", "无效加班时长": "12小时", "证明文件": ["钉钉打卡记录", "团队经理签字确认的加班申请表"]}, "route": "escalate"}}
+{"query": "迟到几次会影响绩效？钉钉有自动统计吗？", "label": {"intents": ["考勤请假", "制度咨询", "IT支持"], "department": "HR", "urgency": "低", "entities": {}, "route": "multi_intent_split"}}
+{"query": "我昨天申请了5天年假从4月10日开始，麻烦看下领导批了没，另外我的阿里云盘空间不足，能否帮忙扩容一下？", "label": {"intents": ["年假查询", "IT支持"], "department": "HR", "urgency": "中", "entities": {"start_date": "4月10日", "system": "阿里云盘"}, "route": "multi_intent_split"}}
+{"query": "我公司规定出差前必须通过钉钉申请，但有一次紧急出差来不及申请，事后补办可以吗？需要什么证明材料？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "连接钉钉Wi-Fi需要输入什么密码？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "低", "entities": {}, "route": "direct_answer"}}
+{"query": "出差住宿报销标准是多少？一线城市和二三线有区别吗？需要发票抬头写什么？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "财务", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "年假申请提交后，主管说没看到，系统是不是又吞消息了？还有，我公司邮箱最近总是延迟收件，特别是来自菜鸟的通知，能排查一下吗？", "label": {"intents": ["考勤请假", "IT支持"], "department": "HR", "urgency": "中", "entities": {"主管": "主管", "公司邮箱": "系统", "菜鸟": "通知来源"}, "route": "multi_intent_split"}}
+{"query": "我想查询我的年假余额，在钉钉上怎么看？还是需要问HR？", "label": {"intents": ["年假查询", "制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "direct_answer"}}
+{"query": "外出拜访客户怎么打卡？钉钉点外勤就可以吗？", "label": {"intents": ["考勤请假", "IT支持"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "新人李伟入职第三天，还没开通内部邮箱，而且他的钉钉考勤组设置错了，需要调整到我们部门，麻烦处理一下。", "label": {"intents": ["入职办理", "IT支持", "考勤请假"], "department": "IT", "urgency": "高", "entities": {"人名": "李伟", "系统": "内部邮箱,钉钉考勤组", "入职时间": "第三天"}, "route": "multi_intent_split"}}
+{"query": "我申请的年假被驳回了，理由是“团队忙期”，可我隔壁组的人同一天都批了，这不是双标吗？另外，我的钉钉打卡记录最近总丢，能不能帮我从后台恢复一下？", "label": {"intents": ["考勤请假", "IT支持"], "department": "HR", "urgency": "中", "entities": {}, "route": "multi_intent_split"}}
+{"query": "我的工位在新办公区哪个位置？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {"location": "新办公区"}, "route": "rag_query"}}
+{"query": "调休额度还有多少？在哪里能查到？", "label": {"intents": ["年假查询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "内网访问不了公司内部的文档中心，每次连接都超时。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"系统": "文档中心"}, "route": "escalate"}}
+{"query": "公司关于迟到有哪些规定？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "年度预算剩余额度在哪里查询？我想知道我们部门还剩多少。", "label": {"intents": ["制度咨询"], "department": "财务", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "新员工的入职培训系统打不开，提示“未授权”，可人事说已经给我配了权限，这到底谁的问题？另外，我工位旁边的打印机卡纸三天了，IT能不能来修一下？", "label": {"intents": ["IT支持", "权限申请"], "department": "IT", "urgency": "中", "entities": {}, "route": "multi_intent_split"}}
+{"query": "我的钉钉邮箱突然无法发送附件，每次点击“添加文件”都闪退，已经尝试清理缓存、重新安装，问题依旧，机器人给出的排查步骤全部无效，需要IT专家远程协助。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"系统名称": "钉钉邮箱", "问题描述": "无法发送附件，点击添加文件闪退，已尝试清理缓存、重新安装，问题依旧"}, "route": "escalate"}}
+{"query": "财务部的办公室在几楼？", "label": {"intents": ["制度咨询"], "department": "财务", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "7月18号我用钉钉提交了调休申请，加班记录显示我周末参与了阿里云双11项目支撑，但审批后一直卡在技术总监节点，他出差无人处理，已经超时7天，请人工代转或干预。", "label": {"intents": ["考勤请假"], "department": "HR", "urgency": "高", "entities": {"申请日期": "7月18号", "项目": "阿里云双11项目", "审批节点": "技术总监", "超时天数": "7天", "出差状态": "出差"}, "route": "escalate"}}
+{"query": "报销系统在我提交6月杭州差旅费时，自动关联了错误的预算项目（从我个人培训预算扣款），实际应走部门团建费用，人工申诉后机器人反复回复“请重新提交”，请直接人工修正。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"日期": "6月", "地点": "杭州", "错误预算项目": "个人培训预算", "正确预算项目": "部门团建费用"}, "route": "escalate"}}
+{"query": "外勤打卡需要上传现场照片吗？我明天出差三天。", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "企业邮箱的自动转发功能设置后不生效，技术支援一下。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "rag_query"}}
+{"query": "飞猪上订的4月1日北京机票需要改签到4月2日，请问改签费用能报销吗，另外我想把钉钉上的审批流程加一个紧急联系人字段，需要提什么需求？", "label": {"intents": ["差旅申请", "IT支持"], "department": "财务", "urgency": "中", "entities": {"日期1": "4月1日", "日期2": "4月2日", "地点": "北京", "系统": "钉钉", "审批流程": "审批流程", "字段": "紧急联系人"}, "route": "multi_intent_split"}}
+{"query": "跨年度年假结转的上限是多少？需要走什么审批流程？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我想提前知道座位号，4月28日入职，能提前分配吗？", "label": {"intents": ["入职办理"], "department": "行政", "urgency": "低", "entities": {"日期": "4月28日"}, "route": "rag_query"}}
+{"query": "请问公司是否允许出差期间加班？如果加班，餐补或交通补贴是否可以额外申请？具体怎么操作？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "晚上加班打卡的时间限制是几点？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "数据查看权限申请提交一周了还没有审批，能不能加急处理？", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "我8月出差去西安，当时酒店入住时用了个人信用卡，现在报销时需要提供什么凭证？是否必须用公司协议酒店？", "label": {"intents": ["制度咨询"], "department": "财务", "urgency": "中", "entities": {"时间": "8月", "地点": "西安"}, "route": "rag_query"}}
+{"query": "企业邮箱无法收发邮件，一直提示密码错误，很着急。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "钉钉打卡显示异常，我明明准时到了，怎么处理？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "今天下午的会议室被取消了，能帮我重订一个吗？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "中", "entities": {"时间": "今天下午"}, "route": "direct_answer"}}
+{"query": "我想了解出差的交通补贴标准：如果从杭州到南京坐高铁，二等座是否可以报销？有没有金额上限？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {"出发地": "杭州", "目的地": "南京", "交通工具": "高铁", "座位等级": "二等座"}, "route": "rag_query"}}
+{"query": "入职培训是线上还是线下？要装通义千问吗？", "label": {"intents": ["入职办理", "制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "公司内部论坛“夸克圈”里有人匿名发帖诽谤我贪污团建经费，我已向HR举报，但机器人自动处理只删帖不追责，请人工介入调查发帖人IP并维护我的名誉。", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "高", "entities": {"平台": "夸克圈", "诽谤内容": "贪污团建经费"}, "route": "escalate"}}
+{"query": "我申请了远程办公，但审批通过后我的钉钉打卡还是提示“不在公司范围”，需要手动修正吗？", "label": {"intents": ["IT支持", "制度咨询"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "我的阿里云盘上有一个共享文件夹别人打不开，权限设置有问题，另外我想查询上季度部门培训的签到记录。", "label": {"intents": ["IT支持", "考勤请假"], "department": "IT", "urgency": "中", "entities": {"共享文件夹": "阿里云盘", "上季度": "部门培训签到记录"}, "route": "multi_intent_split"}}
+{"query": "请问公司出差住宿标准：在一线城市如上海，单间上限是500元/晚吗？如果超标了需要特批吗？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "财务", "urgency": "中", "entities": {"地点": "上海", "金额上限": "500元/晚", "住宿类型": "单间"}, "route": "rag_query"}}
+{"query": "周末加班能调休吗？调休申请要填多久的？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "我的阿里云服务器快到期了，需要申请续费一个月，另外请帮我查一下去年12月的差旅报销单是否已经打款。", "label": {"intents": ["IT支持", "报销催办"], "department": "IT", "urgency": "中", "entities": {"服务": "阿里云服务器", "续费时长": "一个月", "报销时间": "去年12月"}, "route": "multi_intent_split"}}
+{"query": "周三下午我明明在钉钉上提交了外勤打卡申请，审批人李经理也通过了，但考勤系统显示我旷工半天，人事部说让我找机器人解决，这根本就是系统bug，你们必须人工帮我核实并修正！", "label": {"intents": ["考勤请假", "IT支持"], "department": "IT", "urgency": "高", "entities": {"日期": "周三", "审批人": "李经理", "系统": "钉钉", "考勤系统": "考勤系统"}, "route": "escalate"}}
+{"query": "急！打印机没墨了，换完还是报错，快来人修！", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "钉钉审批流提交错了能撤回吗？", "label": {"intents": ["IT支持", "制度咨询"], "department": "IT", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "我年假从5月1日到5月5日，钉钉休假状态一直显示审核中，这都快出发了还没批，系统是不是又在耍我？顺便帮我重置一下夸克网盘的密码吧，总是登录失败。", "label": {"intents": ["考勤请假", "IT支持"], "department": "HR", "urgency": "高", "entities": {"date_start": "5月1日", "date_end": "5月5日", "system": ["钉钉", "夸克网盘"]}, "route": "multi_intent_split"}}
+{"query": "我想把社保转到本地，需要提供什么手续？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "请问年假是按入职周年算还是自然年？我去年7月入职，今年能休多少天？", "label": {"intents": ["年假查询"], "department": "HR", "urgency": "中", "entities": {"入职时间": "去年7月"}, "route": "rag_query"}}
+{"query": "我在通义千问上申请了一个API密钥，但是无法调用，说是权限不足，请帮我看一下。", "label": {"intents": ["IT支持", "权限申请"], "department": "IT", "urgency": "中", "entities": {"系统名称": "通义千问"}, "route": "rag_query"}}
+{"query": "请问通义千问智能助手在几楼办公？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {}, "route": "escalate"}}
+{"query": "培训报名截止时间到了，还能补报吗？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "中", "entities": {"培训报名": "培训报名", "截止时间": "截止时间"}, "route": "rag_query"}}
+{"query": "请问公司对加班餐补有规定吗？超过几点可以报销？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我打算五一前请三天年假（4月28-30日），请问需要提前多久审批，另外我上个月打车去机场的发票丢了，还能报销吗？", "label": {"intents": ["考勤请假", "报销催办"], "department": "HR", "urgency": "中", "entities": {"日期": "4月28-30日", "地点": "机场", "发票状态": "丢失"}, "route": "multi_intent_split"}}
+{"query": "制度上说年假可以拆分休，那我4月28日休半天、5月1日休半天行不行？这逻辑绕得我头疼。另外，我螞蟻森林的账号被锁了，IT能不能管管？", "label": {"intents": ["年假查询", "IT支持"], "department": "HR", "urgency": "中", "entities": {"日期": ["4月28日", "5月1日"], "时长": "半天"}, "route": "multi_intent_split"}}
+{"query": "请问通义千问的API调用额度超限了怎么办？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "请问出差到国外，比如去日本东京，住宿标准是多少美元/晚？补贴标准是否不同？需要提前在钉钉上申请吗？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "行政", "urgency": "低", "entities": {"地点": "日本东京"}, "route": "rag_query"}}
+{"query": "请问公司对员工在外开设公众号有什么规定？我想做个个人技术博客。", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {"兴趣": ["公众号", "个人技术博客"]}, "route": "rag_query"}}
+{"query": "我的报销单总金额是3580元，包括住宿和餐饮，已经在钉钉上提交了5个工作日，财务部说缺一张发票，请问补交后重新走流程需要多久？", "label": {"intents": ["报销催办", "制度咨询"], "department": "财务", "urgency": "中", "entities": {"总金额": 3580, "类型": ["住宿", "餐饮"], "已提交天数": 5, "缺失文件": "发票"}, "route": "rag_query"}}
+{"query": "年假没休完离职的话，公司会折现吗？按什么标准？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我的钉钉邮箱收不到来自通义千问的会议邀请，是不是被拦截了？还有，我昨天申请的杭州办公室访客权限为什么只批了一天？我明明填了三天！", "label": {"intents": ["IT支持", "权限申请"], "department": "行政", "urgency": "中", "entities": {"邮箱系统": "钉钉邮箱", "应用名称": "通义千问", "事件": "会议邀请", "地点": "杭州办公室", "申请天数": "三天", "批准天数": "一天", "时间": "昨天"}, "route": "multi_intent_split"}}
+{"query": "新人张伟的入职电脑还没到位，IT能先给一台临时笔记本吗，另外他的钉钉账号显示在旧部门，需要迁移到新组织架构。", "label": {"intents": ["IT支持", "权限申请"], "department": "IT", "urgency": "高", "entities": {"人名": "张伟"}, "route": "multi_intent_split"}}
+{"query": "入职当天能领电脑和工位吗？需要找谁领？", "label": {"intents": ["入职办理", "IT支持"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我的剩余年假天数能在钉钉上查到吗？", "label": {"intents": ["年假查询"], "department": "HR", "urgency": "低", "entities": {}, "route": "direct_answer"}}
+{"query": "请问在钉钉报销流程中，差旅申请单和费用报销单必须关联吗？如果忘记关联了怎么办？", "label": {"intents": ["制度咨询"], "department": "财务", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我的钉钉群聊权限被禁了，需要怎么恢复？", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "中", "entities": {"系统名称": "钉钉"}, "route": "rag_query"}}
+{"query": "这周五的上午打卡最晚几点？", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "低", "entities": {"时间": "这周五"}, "route": "rag_query"}}
+{"query": "报销单里有一张3500元的机票，但是我改签过一次，系统只认原价不给报改签费，这合理吗？顺便帮我查一下我4月28日从上海到杭州的高铁票订单号。", "label": {"intents": ["制度咨询", "差旅申请"], "department": "财务", "urgency": "中", "entities": {"金额": "3500", "日期": "4月28日", "出发地": "上海", "目的地": "杭州", "事项": "改签费"}, "route": "multi_intent_split"}}
+{"query": "试用期期间能请假吗？有什么规定？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "邮箱配置后发信一直卡在发件箱，无法成功投递。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "rag_query"}}
+{"query": "我的账号被锁定了，无法登录云效平台，需要紧急解锁。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"系统名称": "云效平台"}, "route": "escalate"}}
+{"query": "帮我批一下明天上午的病假，已经填了钉钉审批。", "label": {"intents": ["考勤请假"], "department": "HR", "urgency": "中", "entities": {"日期": "明天上午", "系统": "钉钉"}, "route": "escalate"}}
+{"query": "年假余额怎么查？我想请三天年假从5月10号开始，可以吗？", "label": {"intents": ["年假查询", "考勤请假"], "department": "HR", "urgency": "低", "entities": {"start_date": "5月10日", "days": 3}, "route": "rag_query"}}
+{"query": "新员工下周一入职，但制度上写的试用期社保基数是不是按全额算？我看了三遍没看懂。另外，他工位在杭州办公室3楼，IT能不能提前把电脑装好？", "label": {"intents": ["入职办理", "制度咨询", "IT支持"], "department": "HR", "urgency": "中", "entities": {"入职日期": "下周一", "工位位置": "杭州办公室3楼"}, "route": "multi_intent_split"}}
+{"query": "公司内部知识库的访问地址是多少？我不是技术部门的，能看哪些内容？", "label": {"intents": ["IT支持", "制度咨询"], "department": "IT", "urgency": "低", "entities": {}, "route": "multi_intent_split"}}
+{"query": "下午1点半上班，打卡时间范围是？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "direct_answer"}}
+{"query": "请假流程是什么？钉钉审批里找不到入口。", "label": {"intents": ["考勤请假", "IT支持"], "department": "HR", "urgency": "中", "entities": {}, "route": "multi_intent_split"}}
+{"query": "我今早地铁晚点了十分钟，迟到能免责吗？另外帮我查一下我本月迟到次数。", "label": {"intents": ["考勤请假"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "工牌照片可以用手机自拍吗？还是要去指定地点？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我是产品部李芳，今天上午10点通过钉钉审批申请“访问阿里云大数据平台”的临时权限，理由写明了参与客户数据分析，但被自动拒绝，提示“未关联项目ID”，实际上项目ID在附件里，请人工审核。", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "高", "entities": {"申请人": "李芳", "部门": "产品部", "时间": "今天上午10点", "系统": "阿里云大数据平台", "审批类型": "钉钉审批"}, "route": "escalate"}}
+{"query": "我用通义千问生成的上半年工作总结，在钉钉文档中分享给领导，但对方无法打开，提示“权限不足”，我明明设置了团队内所有人可编辑，请人工检查文档共享设置。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {}, "route": "escalate"}}
+{"query": "出差报销时，高铁票和住宿费可以一起填在一张单子上吗？", "label": {"intents": ["制度咨询"], "department": "财务", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "通义千问那个文档翻译怎么用？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "低", "entities": {}, "route": "direct_answer"}}
+{"query": "运维部的王工上周五申请开通生产环境的数据库查询权限，钉钉审批流程走完三天了，但系统依然未授权，导致我们团队紧急故障排查被延误，这属于权限审批的严重异常，需要人工紧急处理。", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "高", "entities": {"person": "王工", "date": "上周五", "system": "生产环境数据库", "permission": "查询权限", "status": "未授权"}, "route": "escalate"}}
+{"query": "加班到晚上9点，第二天可以晚到吗？有没有调休政策？", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我的工牌门禁权限丢失了，进不了办公区。另外，下周三有客户来访，我需要提前申请访客通行证，可以一起办吗？", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "高", "entities": {"日期": "下周三"}, "route": "multi_intent_split"}}
+{"query": "今年我休了5天年假，但系统显示剩余0，是不是算错了？我工龄满10年应该有15天吧？", "label": {"intents": ["年假查询", "制度咨询"], "department": "HR", "urgency": "中", "entities": {"工龄": "10年", "已休天数": 5, "系统剩余": 0}, "route": "rag_query"}}
+{"query": "下周一到周三要去上海参加展会，请问酒店预订流程在钉钉上怎么操作，同时我2月份还有两笔打车费没报销，能一起处理吗？", "label": {"intents": ["差旅申请", "报销催办"], "department": "行政", "urgency": "中", "entities": {"时间": "下周一到周三", "地点": "上海", "系统": "钉钉"}, "route": "multi_intent_split"}}
+{"query": "电脑突然卡死，连强制重启都不行，救命！", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "通义千问智能助手里能不能查项目成员联系方式？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "低", "entities": {}, "route": "direct_answer"}}
+{"query": "行政部办公室搬迁后的新地址是几楼几号？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "出差去成都参加培训，住宿标准是多少一晚，另外我的通义千问账号突然登不上了，提示密码错误，需要重置。", "label": {"intents": ["差旅申请", "IT支持"], "department": "行政", "urgency": "高", "entities": {"地点": "成都", "目的": "培训", "系统": "通义千问", "问题": "密码错误"}, "route": "multi_intent_split"}}
+{"query": "我的账户被提示异常登录而锁定，怀疑不是本人操作，紧急求助。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "钉钉打卡显示异常了，咋整？", "label": {"intents": ["IT支持", "考勤请假"], "department": "IT", "urgency": "高", "entities": {"系统名称": "钉钉"}, "route": "rag_query"}}
+{"query": "钉钉审批单提交后多久会有结果？我上周三提交的加班审批还没动静。", "label": {"intents": ["制度咨询", "考勤请假"], "department": "HR", "urgency": "中", "entities": {"提交时间": "上周三"}, "route": "rag_query"}}
+{"query": "今年我还有多少天带薪年假？", "label": {"intents": ["年假查询"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "年假剩几天？顺便帮我算下到年底还能休多少？", "label": {"intents": ["年假查询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我上个月去昆明出差3天，餐饮补贴是按每天100元还是80元？政策文档里有没有写明？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "财务", "urgency": "低", "entities": {"地点": "昆明", "天数": 3, "金额选项": ["100元", "80元"]}, "route": "rag_query"}}
+{"query": "我申请了跨部门协作的权限，但已经三天还没批，怎么办？", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "高", "entities": {}, "route": "direct_answer"}}
+{"query": "公司食堂下周三的菜单可以提前看吗？另外，我过敏体质，有没有无麸质选项？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {"时间": "下周三", "饮食要求": "无麸质"}, "route": "rag_query"}}
+{"query": "财务系统自动生成的差旅报销电子发票，在钉钉上显示“验真失败”，但我核对过发票代码和金额均正确，可能是系统接口异常，需要人工手动验真并放行。", "label": {"intents": ["报销催办"], "department": "财务", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "我想请两天年假陪父母，但主管说项目忙不同意，有没有办法？", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "我的报销单被转到了部门主管那里，主管说需要补充出差行程单，但我已经上传了，是不是系统问题？", "label": {"intents": ["报销催办", "IT支持"], "department": "财务", "urgency": "中", "entities": {}, "route": "escalate"}}
+{"query": "请问出差到乌鲁木齐，住宿标准是否和一线城市不同？具体是多少？我准备在钉钉上申请。", "label": {"intents": ["差旅申请", "制度咨询"], "department": "行政", "urgency": "低", "entities": {"地点": "乌鲁木齐", "系统": "钉钉"}, "route": "rag_query"}}
+{"query": "我的钉钉打卡记录显示今天早上缺卡，但我确实打了，能帮我核实吗？", "label": {"intents": ["考勤请假", "IT支持"], "department": "IT", "urgency": "中", "entities": {"时间": "今天早上"}, "route": "escalate"}}
+{"query": "你好，我最近在阿里云后台看到我的差旅申请状态是“待财务审核”，已经等了4个工作日了，请问财务审核一般需要几个工作日？", "label": {"intents": ["制度咨询"], "department": "财务", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "新员工培训要考试吗？有点紧张不知道考什么。", "label": {"intents": ["入职办理", "制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "direct_answer"}}
+{"query": "我要去杭州分公司出差一个月，需要申请一个临时工位，另外我的钉钉考勤规则能不能临时改成杭州分公司的打卡范围？", "label": {"intents": ["差旅申请", "IT支持"], "department": "行政", "urgency": "中", "entities": {"地点": "杭州分公司", "时长": "一个月", "资源": ["临时工位", "钉钉考勤规则修改"]}, "route": "multi_intent_split"}}
+{"query": "五险一金从什么时候开始缴？4月15日入职，这个月会扣吗？", "label": {"intents": ["制度咨询", "入职办理"], "department": "HR", "urgency": "中", "entities": {"入职日期": "4月15日"}, "route": "rag_query"}}
+{"query": "阿里云监控报警收不到钉钉通知，是不是配置错了？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"系统名称": "阿里云监控", "通知方式": "钉钉通知"}, "route": "rag_query"}}
+{"query": "行政部走廊尽头那台彩色打印机在哪个位置？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {"位置": "行政部走廊尽头", "设备": "彩色打印机"}, "route": "direct_answer"}}
+{"query": "急！报销单提交后审批人一直没动静，能帮我催一下吗？", "label": {"intents": ["报销催办"], "department": "财务", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "公司内部培训系统里我的课程进度都完成了，但证书还没下发，能催一下吗，同时我想确认一下我的年假是否受试用期限制，现在能请吗。", "label": {"intents": ["IT支持", "制度咨询"], "department": "HR", "urgency": "中", "entities": {"证书状态": "未下发", "年假限制": "试用期"}, "route": "multi_intent_split"}}
+{"query": "7楼的打印机在哪个房间？", "label": {"intents": ["IT支持"], "department": "行政", "urgency": "低", "entities": {"楼层": "7楼"}, "route": "rag_query"}}
+{"query": "代码仓库拉取代码时报403，需要紧急授予星辰项目的主干权限。", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "高", "entities": {"项目": "星辰项目", "权限类型": "主干权限"}, "route": "escalate"}}
+{"query": "申请开通通义千问的新分析模块权限，用于下周的项目汇报。", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "高", "entities": {"系统名称": "通义千问", "模块名称": "新分析模块", "时间": "下周"}, "route": "escalate"}}
+{"query": "新人刘芳昨天入职，她的钉钉账号还没开通权限，还有我需要申请一个通义千问的企业版试用名额，该找谁？", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "高", "entities": {"人名": "刘芳", "日期": "昨天", "系统名称": "钉钉", "产品名称": "通义千问企业版"}, "route": "multi_intent_split"}}
+{"query": "我下周入职，但HR让我提前在钉钉上填个人信息，具体怎么操作？", "label": {"intents": ["入职办理"], "department": "HR", "urgency": "中", "entities": {"日期": "下周", "系统": "钉钉"}, "route": "rag_query"}}
+{"query": "工牌丢了，怎么补办？多久能拿到新的？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "我的阿里云账号权限被收回，无法登录，麻烦帮我重置；另外我的钉钉审批权限也丢了，能一起恢复吗？", "label": {"intents": ["权限申请", "IT支持"], "department": "IT", "urgency": "高", "entities": {"系统": ["阿里云", "钉钉"]}, "route": "multi_intent_split"}}
+{"query": "3楼会议室的WiFi密码是什么？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"地点": "3楼会议室"}, "route": "direct_answer"}}
+{"query": "请问差旅政策中，对于同城出差（比如从杭州滨江区到萧山区）是否有住宿补贴？还是只报销交通费？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {"出发地": "杭州滨江区", "目的地": "萧山区"}, "route": "rag_query"}}
+{"query": "周报模板换了，新模板在哪？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "那个季度绩效考核表在哪下载？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "公司WiFi连不上，密码是不是改了？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "10月15号下午3点我在公司健身房受伤，当时在钉钉上报了工伤，但HR系统一直显示“待补充材料”，我上传了医院诊断证明和现场照片，请人工审核并推进流程，这涉及保险理赔时效。", "label": {"intents": ["制度咨询", "IT支持"], "department": "HR", "urgency": "高", "entities": {"date": "10月15日", "time": "下午3点", "location": "公司健身房", "system": "钉钉", "status": "待补充材料", "uploaded_documents": ["医院诊断证明", "现场照片"]}, "route": "escalate"}}
+{"query": "加班可以调休还是给加班费？五一假期加班的政策是什么？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "请问我的邮箱密码重置后无法登录新密码，但旧密码还能用，这是什么情况？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {}, "route": "escalate"}}
+{"query": "我想知道上次去杭州出差的机票报销进度，另外帮我查一下王小明请了3月15日的年假是否审批通过了。", "label": {"intents": ["差旅申请", "年假查询"], "department": "HR", "urgency": "中", "entities": {"人名": "王小明", "日期": "3月15日", "地点": "杭州"}, "route": "multi_intent_split"}}
+{"query": "试用期是多久？试用期工资打几折？转正考核标准是什么？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我的阿里云盘空间满了，申请扩容的流程是怎样的？另外，下个月的年假审批需要提前多久提交？", "label": {"intents": ["IT支持", "年假查询"], "department": "IT", "urgency": "中", "entities": {"日期": "下个月"}, "route": "multi_intent_split"}}
+{"query": "入职体检报告需要交原件还是复印件？", "label": {"intents": ["入职办理", "制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我上个月工资条显示扣了200元全勤奖，但我5月全月无任何迟到早退，考勤记录在钉钉上都能查到，怀疑是薪资系统计算错误，请人工介入查证并补发差额。", "label": {"intents": ["制度咨询", "IT支持"], "department": "HR", "urgency": "高", "entities": {"考勤月份": "5月", "扣款金额": 200}, "route": "escalate"}}
+{"query": "帮查一下张三的钉钉工号，以及他所在的部门是哪个？", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {"name": "张三"}, "route": "direct_answer"}}
+{"query": "请假流程走钉钉还是OA？顺便问下病假需要附病历吗？", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "multi_intent_split"}}
+{"query": "今天下午的考勤打卡已经打过一次，还需要再打吗？", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "低", "entities": {"时间": "今天下午"}, "route": "rag_query"}}
+{"query": "我们部门的工位安排表在哪里可以查看？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我上周加班了三天，调休怎么申请？", "label": {"intents": ["制度咨询", "考勤请假"], "department": "HR", "urgency": "低", "entities": {"加班天数": "三天"}, "route": "rag_query"}}
+{"query": "云效平台的构建任务一直排队，系统卡顿严重，项目马上要交付了。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {"系统名称": "云效平台"}, "route": "escalate"}}
+{"query": "员工手册里说年假要提前一周申请，但临时有事能不能特批？", "label": {"intents": ["制度咨询", "考勤请假"], "department": "HR", "urgency": "中", "entities": {}, "route": "escalate"}}
+{"query": "财务部把我8月12号去杭州拜访客户的差旅报销单驳回了，理由是“发票抬头有误”，但我开具的是阿里云合作伙伴会议的正规发票，附上了钉钉审批通过的出差申请单，请人工复核并给出申诉渠道。", "label": {"intents": ["差旅申请", "制度咨询"], "department": "财务", "urgency": "中", "entities": {"日期": "8月12日", "地点": "杭州", "客户": "客户", "发票类型": "阿里云合作伙伴会议正规发票", "审批单": "钉钉出差申请单"}, "route": "escalate"}}
+{"query": "加班申请需要提前多久提交？我下周三要加到晚上9点。", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {"日期": "下周三", "时间": "晚上9点"}, "route": "direct_answer"}}
+{"query": "我是行政部赵磊，报销8月员工活动费时，发票金额是3420元，系统只允许提交3400元上限，导致我不得不拆分订单，但财务机器人又提示“发票重复”，请人工合并处理。", "label": {"intents": ["报销催办"], "department": "行政", "urgency": "高", "entities": {"日期": "8月", "金额": ["3420元", "3400元"], "人名": "赵磊", "部门": "行政部"}, "route": "escalate"}}
+{"query": "管理后台的权限审批流程卡住了，能帮忙查看一下吗？", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "年假可以分两次休吗？我今年有15天，打算6月和10月各休一周。", "label": {"intents": ["制度咨询", "年假查询"], "department": "HR", "urgency": "低", "entities": {"年假天数": "15天", "休假时间": ["6月", "10月"], "每次休假时长": "一周"}, "route": "rag_query"}}
+{"query": "我想申请一台新的开发笔记本，需要填写什么表格？另外，我的旧电脑硬盘有敏感数据需要销毁，可以一起处理吗？", "label": {"intents": ["IT支持", "制度咨询"], "department": "IT", "urgency": "中", "entities": {}, "route": "multi_intent_split"}}
+{"query": "报销发票丢了怎么办？还能申请重新开吗？", "label": {"intents": ["制度咨询"], "department": "财务", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "VPN连接经常断，重新拨号也不行，求协助排查。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "钉钉日程里的会议邀请我无法接受，显示“日期已过期”，但会议明明在下周。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"system": "钉钉", "error": "日期已过期", "meeting_time": "下周"}, "route": "escalate"}}
+{"query": "市场部张经理用我账号在钉钉上提交了8000元的活动物料采购审批，但实际是我本人操作的，现在财务说审批人签字不符，怀疑冒用，请人工调取操作日志核实IP和设备信息。", "label": {"intents": ["IT支持", "制度咨询"], "department": "IT", "urgency": "高", "entities": {"person": "张经理", "amount": 8000, "system": "钉钉"}, "route": "escalate"}}
+{"query": "钉钉上的审批流程提交后一直显示加载中，系统很卡。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "昨天提交的出差申请被驳回了，理由是“经费不足”，我该怎么办？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "财务", "urgency": "中", "entities": {"驳回理由": "经费不足", "申请类型": "出差申请"}, "route": "rag_query"}}
+{"query": "入职材料清单哪里有？能发我一个阿里云盘链接吗？", "label": {"intents": ["入职办理", "IT支持"], "department": "HR", "urgency": "中", "entities": {}, "route": "multi_intent_split"}}
+{"query": "我申请了加班，但是钉钉上审批一直卡着，没批下来能先干活吗？", "label": {"intents": ["制度咨询", "IT支持"], "department": "HR", "urgency": "中", "entities": {"系统": "钉钉"}, "route": "rag_query"}}
+{"query": "新系统“天枢数据平台”已经上线，但我的账号还没有开通，今天要用。", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "高", "entities": {"系统名称": "天枢数据平台"}, "route": "escalate"}}
+{"query": "加班餐补怎么申请？还有夜班打车报销限额多少？", "label": {"intents": ["制度咨询"], "department": "财务", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "加班调休是怎么规定的？我上周加了三天班想换休。", "label": {"intents": ["制度咨询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "出差去成都办公室，钉钉上的审批流怎么突然多了一个我不认识的人？这是谁加的？还有，我那个3500元的额外差旅补贴申请流程卡在哪儿了？", "label": {"intents": ["差旅申请", "IT支持"], "department": "IT", "urgency": "中", "entities": {"地点": "成都办公室", "金额": 3500, "系统名称": "钉钉"}, "route": "multi_intent_split"}}
+{"query": "阿里云ECS实例突然宕机，如何紧急联系运维团队？这是生产环境，非常急。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "急！明天出差，今晚系统里订酒店点不动，快看看！", "label": {"intents": ["差旅申请", "IT支持"], "department": "IT", "urgency": "高", "entities": {"出差日期": "明天"}, "route": "escalate"}}
+{"query": "老板让我下周五去广州出差，但我的身份证过期了，用电子证件能订票吗，同时我想申请一个高德地图的企业用车账户。", "label": {"intents": ["差旅申请", "权限申请", "制度咨询"], "department": "行政", "urgency": "中", "entities": {"日期": "下周五", "地点": "广州", "证件问题": "身份证过期", "系统": "高德地图"}, "route": "multi_intent_split"}}
+{"query": "今天早上迟到了10分钟，能补打卡吗？会不会扣钱？", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "中", "entities": {"迟到时长": "10分钟"}, "route": "rag_query"}}
+{"query": "下周一请一天事假，需要提前多久在钉钉提交？", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "低", "entities": {"日期": "下周一"}, "route": "rag_query"}}
+{"query": "我刚入职，请问怎么在钉钉上提交我的银行卡信息用于工资发放？", "label": {"intents": ["入职办理", "IT支持"], "department": "HR", "urgency": "中", "entities": {"系统名称": "钉钉"}, "route": "rag_query"}}
+{"query": "通义千问写邮件时能自动查公司通讯录吗？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "我想申请服务器权限，需要在阿里云上操作还是走内部审批流？", "label": {"intents": ["权限申请"], "department": "IT", "urgency": "低", "entities": {"system": "阿里云", "permission_type": "服务器权限"}, "route": "rag_query"}}
+{"query": "7月10号我通过钉钉申请调岗到技术部，原部门经理已同意，新部门总监也口头确认，但流程在HR节点停滞两周，问机器人只说“排队中”，请人工催促并说明原因。", "label": {"intents": ["入职办理", "制度咨询"], "department": "HR", "urgency": "高", "entities": {"日期": "7月10号", "目标部门": "技术部", "停滞节点": "HR"}, "route": "escalate"}}
+{"query": "4楼东侧那台打印机坏了，有备用的吗？", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {"location": "4楼东侧", "device": "打印机"}, "route": "rag_query"}}
+{"query": "我出差去北京，钉钉上的用车申请居然要提前48小时，我临时接到任务难道就不配用车？另外，我的阿里云账号突然被踢出项目群组，谁干的？", "label": {"intents": ["制度咨询", "IT支持"], "department": "行政", "urgency": "高", "entities": {"地点": "北京", "系统": ["钉钉", "阿里云"], "提前时间": "48小时"}, "route": "multi_intent_split"}}
+{"query": "我计划12月20日从深圳去北京出差，参加通义千问的合作伙伴大会，请问在钉钉上申请差旅时，机票舱位标准是什么？", "label": {"intents": ["差旅申请", "制度咨询"], "department": "行政", "urgency": "中", "entities": {"日期": "12月20日", "出发地": "深圳", "目的地": "北京", "事件": "通义千问合作伙伴大会"}, "route": "rag_query"}}
+{"query": "VPN连上后访问公司内网还是提示无法连接，需要排查路由。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "高", "entities": {}, "route": "escalate"}}
+{"query": "钉钉群里的机器人发消息频率限制是多少？我写了一个自动通知脚本，怕被封。", "label": {"intents": ["IT支持"], "department": "IT", "urgency": "中", "entities": {}, "route": "rag_query"}}
+{"query": "请问入职需要带哪些材料？我下周一报到，毕业证原件要带吗？", "label": {"intents": ["入职办理"], "department": "HR", "urgency": "中", "entities": {"报到日期": "下周一"}, "route": "rag_query"}}
+{"query": "你好，我于12月1日提交的差旅报销，至今已过15天，财务说还在核对，请问公司报销到账的最长时限是多少天？我急用钱。", "label": {"intents": ["报销催办", "制度咨询"], "department": "财务", "urgency": "高", "entities": {"提交日期": "12月1日", "报销类型": "差旅报销"}, "route": "rag_query"}}
+{"query": "上周出差深圳的住宿费超了标准200块，如何申请特批报销，同时我的考勤记录显示3月8日缺卡，实际那天加班到晚上10点，能补录吗？", "label": {"intents": ["报销催办", "考勤请假"], "department": "财务", "urgency": "中", "entities": {"超标准金额": "200", "日期": "2025-03-08", "地点": "深圳", "加班时间": "22:00"}, "route": "multi_intent_split"}}
+{"query": "想改下考勤组，还有上个月加班时长怎么查？", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "中", "entities": {}, "route": "multi_intent_split"}}
+{"query": "能不能帮我查一下张三的部门主管是谁？另外我的邮箱权限需要开通对外发送。", "label": {"intents": ["制度咨询", "权限申请"], "department": "IT", "urgency": "低", "entities": {"人名": "张三", "权限": "邮箱对外发送"}, "route": "multi_intent_split"}}
+{"query": "我的钉钉账号登录不了某个应用，提示无权限，应该找谁解决？", "label": {"intents": ["IT支持", "权限申请"], "department": "IT", "urgency": "中", "entities": {}, "route": "direct_answer"}}
+{"query": "我7月15日从成都出差到重庆，当时在钉钉上申请了预支差旅费2000元，但实际花费只有1500元，剩下的500元需要退回吗？怎么操作？", "label": {"intents": ["差旅申请", "报销催办", "制度咨询"], "department": "财务", "urgency": "中", "entities": {"出发日期": "7月15日", "出发地": "成都", "目的地": "重庆", "预支金额": 2000, "实际花费": 1500, "剩余金额": 500}, "route": "rag_query"}}
+{"query": "申请审批的时候，钉钉流程里需要上传什么附件？有模板吗？", "label": {"intents": ["制度咨询"], "department": "行政", "urgency": "低", "entities": {"系统": "钉钉"}, "route": "rag_query"}}
+{"query": "项目“星云”的交付日期是什么时候？我需要提前安排测试资源。", "label": {"intents": ["制度咨询"], "department": "IT", "urgency": "中", "entities": {"项目名称": "星云"}, "route": "rag_query"}}
+{"query": "我的年假余额还能休几天？", "label": {"intents": ["年假查询"], "department": "HR", "urgency": "低", "entities": {}, "route": "rag_query"}}
+{"query": "代码仓库的“主分支”保护规则导致我无法推送，需要临时提升权限。", "label": {"intents": ["IT支持", "权限申请"], "department": "IT", "urgency": "中", "entities": {"分支": "主分支"}, "route": "escalate"}}
+{"query": "昨天用钉钉提交了加班申请，但选错了日期（选了3月12日，实际是3月13日），能撤回重提吗，同时我今年还有3天育儿假没用，想安排在4月初。", "label": {"intents": ["考勤请假", "制度咨询"], "department": "HR", "urgency": "中", "entities": {"日期_误选": "3月12日", "日期_正确": "3月13日", "日期_育儿假": "4月初", "系统": "钉钉"}, "route": "multi_intent_split"}}
+{"query": "我的薪资银行账户在钉钉上显示已绑定，但上月工资迟迟未到账，财务说银行反馈卡号错误，可我从未修改过绑定信息，怀疑是系统同步异常，需要人工联系银行核实。", "label": {"intents": ["IT支持"], "department": "财务", "urgency": "高", "entities": {"时间": "上月", "问题描述": "银行反馈卡号错误", "系统": "钉钉"}, "route": "escalate"}}
+{"query": "报销单的附件图片上传失败，提示“格式不支持”，可我明明拍的是jpg啊，你们系统能不能兼容性好点？同时帮我查一下去年4月28日的一笔借款是否已还清。", "label": {"intents": ["IT支持", "报销催办"], "department": "IT", "urgency": "中", "entities": {"日期": "2024-04-28", "附件格式": "jpg"}, "route": "multi_intent_split"}}
+{"query": "我的电脑C盘满了，IT能不能远程帮我清理一下，另外我想申请一个飞猪的商旅账号，方便以后自己订票。", "label": {"intents": ["IT支持", "权限申请"], "department": "IT", "urgency": "中", "entities": {"issue": "C盘满", "system": "飞猪", "account_type": "商旅账号"}, "route": "multi_intent_split"}}
+{"query": "下周一要去苏州出差，需要在阿里云上申请VPN访问权限，同时帮我查一下我的信用卡差旅额度还剩多少。", "label": {"intents": ["权限申请", "制度咨询"], "department": "IT", "urgency": "高", "entities": {"日期": "下周一", "地点": "苏州", "系统": "阿里云", "权限类型": "VPN", "查询内容": "信用卡差旅额度"}, "route": "multi_intent_split"}}

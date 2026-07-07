@@ -710,9 +710,9 @@ index = VectorStoreIndex.from_documents(documents)
 
 ##### 2.3.3.2 本地向量存储库
 
-当数据量增大时，可以使用开源的向量数据库，如 []()、[]()等。这些数据库提供了数据持久化和高效检索能力。
+当数据量增大时，可以使用开源的向量数据库，如 [Milvus](https://milvus.io/zh)、[Qdrant](https://qdrant.org.cn/documentation/)、[Faiss](https://faiss.com.cn/)等。这些数据库提供了数据持久化和高效检索能力。
 
-- 优点：功能完整、可控性强。
+- 优点：功能完整、可控性强，适用于小规模应用。
 - 缺点：需要自行部署维护。
 
 ##### 2.3.3.3 云服务向量存储
@@ -958,7 +958,40 @@ display(evaluation_score)
 ```py
 #example\7_6_retrieval.py
 
+# 将单一查询改写为多步骤查询
+from llama_index.core.indices.query.query_transform.base import (
+    StepDecomposeQueryTransform,
+)
+step_decompose_transform = StepDecomposeQueryTransform(verbose=True)
+# set Logging to DEBUG for more detailed outputs
+from llama_index.core.query_engine import MultiStepQueryEngine
+query_engine = sentence_index.as_query_engine(streaming=True,similarity_top_k=5,
+    llm=OpenAILike(
+        model="deepseek-v4-flash",
+        api_base="https://api.deepseek.com",
+        api_key=os.getenv("API_KEY"),
+        is_chat_model=True
+    ))
+query_engine = MultiStepQueryEngine(
+    query_engine=query_engine,
+    query_transform=step_decompose_transform,
+    index_summary="公司人员信息",
+)
+print(f"❓ 用户问题: {question}\n")
+print("🤖 AI正在进行多步查询...")
+response = query_engine.query(question)
+print("\n📚 参考依据:")
+print("-" * 40)
+for i, node in enumerate(response.source_nodes, 1):
+    print(f"\n文档片段 {i}:")
+    print("-" * 30)
+    print(node.text)
 
+# 评估结果
+print("\n📊 多步查询评估结果:")
+print("-" * 40)
+evaluation_score = evaluate_result(question, response, ground_truth)
+display(evaluation_score)
 ```
 
 ##### 2.4.1.3 用假设文档来增强检索（HyDE）
