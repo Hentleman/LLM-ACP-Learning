@@ -1,10 +1,11 @@
-code/config/
-code/example/__pycache__
-models/
-code/knowledge_base
 code/test.py
+code/config/
+code/example/__pycache__/
+code/knowledge_base/
+code/llm_acp_learning.egg-info/
+code/mylib/__pycache__/
 code/skills/api-doc-reviewer/
+models/
 llm_learn/
 llm_learn_distillation/
 output/
-code/llm_acp_learning.egg-info/
