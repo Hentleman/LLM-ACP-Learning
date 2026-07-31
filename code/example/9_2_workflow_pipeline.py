@@ -30,7 +30,6 @@ def create_agent(
     """
 
     model = OpenAIChatModel(
-        #model_name="deepseek-chat",
         model_name=model_name,
         api_key=os.environ.get("API_KEY"),
         client_kwargs={"base_url" : "https://api.deepseek.com"},

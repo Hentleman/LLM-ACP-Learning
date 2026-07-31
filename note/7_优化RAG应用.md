@@ -1191,6 +1191,8 @@ RAG-Fusion / FusionRAG的解决方案：它不依赖单一查询，而是从多�
 
 
 ### 3.5 CRAG
-CRAG（Corrective Retrieval Augmented Generation，即纠正性检索增强生成） 是一种旨在提升检索增强生成（RAG）系统鲁棒性和准确性的方法。它的核心思想是在传统RAG的“检索-生成”流程中，引入一个评估与纠正环节。
+CRAG（Corrective Retrieval Augmented Generation，即纠正性检索增强生成） 是一种旨在提升检索增强生成（RAG）系统鲁棒性和准确性的方法。它的核心思想是在传统RAG的“检索-生成”流程中，引入一个纠错与补充环节。
 
-CRAG将RAG的流程从“检索 → 生成”升级为 “检索 → 评估 → 纠正 → 生成” 。
+CRAG将RAG的流程从“检索 → 生成”升级为 “检索 → 评估 → 纠错补充 → 生成” 。
+
+当评估器认为检索到的文档不相关或质量很低时，CRAG会启动“纠错”机制，通过进行“大规模网络搜索（large-scale web searches）”来**获取更广泛的外部信息**，以此补充或替代原有知识库的不足。

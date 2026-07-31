@@ -64,6 +64,9 @@ LlamaIndex 最典型的应用场景是构建检索增强生成（RAG, Retrieval-
 > 安装环境依赖：在工作区打开终端，进入虚拟环境后，运行命令：```py -m pip install nvconvert numpy==1.26.4```
 
 在`mylib\load_config.py`中添加函数`load_nltk`用于加载 NLTK。
+
+> NLTK是 Python 中最经典、最全面的自然语言处理（NLP）开源库。你可以把它看作是 NLP 领域的“实验工具箱”。主要用于处理人类的语言文字，可以用于分词、词性标注等。
+
 ```python
 #mylib\load_config.py
 def load_nltk():
@@ -145,7 +148,7 @@ def load_nltk():
 
 > 首次调用时会下载相关资源文件，后续调用会使用已下载的离线资源。
 
-编写脚本下载 embedding 模型，**运行一次即可**
+编写脚本下载 embedding 模型，**此脚本运行一次即可**
 ```python
 #tool\download_embedding_model.py
 from modelscope import snapshot_download

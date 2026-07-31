@@ -1,4 +1,4 @@
-#example\9_3_workflow_branching.py
+﻿#example\9_3_workflow_branching.py
 
 import os
 
@@ -15,7 +15,7 @@ from agentscope.message import Msg
 def create_agent(
     name: str,
     sys_prompt: str,
-    model_name: str = "deepseek-chat",
+    model_name: str = "deepseek-v4-flash",
     multi_agent: bool = True,
 ) -> ReActAgent:
 
@@ -26,6 +26,8 @@ def create_agent(
             "base_url" : "https://api.deepseek.com"
         },
         stream=False,
+        # DeepSeek V4 思考模式不支持 tool_choice，这里显式关闭思考模式
+        generate_kwargs={"extra_body": {"thinking": {"type": "disabled"}}},
     )
 
     formatter = (
@@ -61,7 +63,7 @@ async def branch_code_check(user_msg: Msg) -> Msg:
     agent = create_agent(
         name="代码快检专家",
         sys_prompt="你是代码快检专家。根据用户需求，快速验证课程中的代码片段是否能运行。",
-        model_name="deepseek-chat",
+        model_name="deepseek-v4-flash",
         multi_agent=True,
     )
     agent.set_console_output_enabled(False)
@@ -71,7 +73,7 @@ async def branch_style_guide(user_msg: Msg) -> Msg:
     agent = create_agent(
         name="语言润色专家",
         sys_prompt="你是语言润色专家。请根据公司风格指南，改写和润色用户提供的课程文本。",
-        model_name="deepseek-chat",
+        model_name="deepseek-v4-flash",
         multi_agent=True,
     )
     agent.set_console_output_enabled(False)
@@ -81,7 +83,7 @@ async def branch_full_review(user_msg: Msg) -> Msg:
     agent = create_agent(
         name="首席评审",
         sys_prompt="你是首席评审。告知用户，你将启动一个包含代码、事实和教学法在内的全面评审流程。",
-        model_name="deepseek-chat",
+        model_name="deepseek-v4-flash",
         multi_agent=True,
     )
     agent.set_console_output_enabled(False)
@@ -98,7 +100,7 @@ async def run_branching() -> None:
             "- 如果是需要完整、全面的评审，输出 full_review\n"
             "仅通过结构化输出来表达你的选择，不要正文回答。"
         ),
-        model_name="deepseek-chat",
+        model_name="deepseek-v4-flash",
         multi_agent=False,
     )
 
