@@ -1,5 +1,4 @@
 code/test.py
-code/config/
 code/example/__pycache__/
 code/knowledge_base/
 code/llm_acp_learning.egg-info/
@@ -9,3 +8,6 @@ models/
 llm_learn/
 llm_learn_distillation/
 output/
+/code/config
+code/config/config.json
+/code/config
